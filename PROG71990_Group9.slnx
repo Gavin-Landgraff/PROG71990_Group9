@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="PROG71990_Group9/PROG71990_Group9.vcxproj" />
+</Solution>
