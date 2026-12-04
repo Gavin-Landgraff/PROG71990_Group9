@@ -11,9 +11,12 @@ Option 3 – Inventory Management System:
 The program should allow a user to:
      • add a new inventory item
      • remove an item
+
      • search for an item by ID or name
+
      • update item quantity
      • update item price
+
      • display all inventory items
      • display items with low stock
 
